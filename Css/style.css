@@ -47,6 +47,24 @@ body.monument {
     --hover: #445c2b;
 }
 
+/* Voyage*/
+
+body.comment-venir {
+
+    --background: #244AA5;
+    --text-color: #fefae0;
+    --text-color2: #D0A650;
+    --border: #fdfdfd;
+    --hover: #ffffff;
+}
+/* hebergement*/
+body.hebergement {
+    --background: #5F626C;
+    --text-color: #EBEEF2;
+    --text-color2: #AFB2BC;
+    --border: #878A94;
+    --hover: #878A94;
+}
 /* Géneral */
 
 * {
@@ -130,4 +148,80 @@ h1 {
     min-width: 0;
     height: 100%;
     object-fit: cover;
+}
+
+
+/*Trajet*/
+
+#section-trajet{
+    display: flex;
+    background-color:  #244AA5;
+    height: 100vh;
+    align-content: center;
+    
+    
+}
+#img-bus{
+    height: 266.6px;
+}
+#div-trajet{
+    position: relative;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 70px;
+    right: 40px;
+    align-content: center;
+    
+}
+.img-trajet{
+    display: inline-block;
+    width: 450px;
+    margin-bottom:50px ;
+    margin-top: 50px;
+}
+#conteneur{
+    background-color:#244AA5;
+}
+#couleur{
+    color: #D0A650;
+}
+.button-link-venir{
+    text-decoration: none;
+    color: #D0A650;
+}
+.h2-trajet{
+    margin-top: 15px;
+    font-size: 10px;
+    color: rgb(247, 239, 239);
+}
+.img{
+    width: 450px;
+}
+.img-hebergement{
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    width: 25vw;
+    height: 25vh;
+
+
+}
+h3{
+    font-size: 16px;
+    color: white;
+    margin-bottom: 1px;
+    margin-top: 8px;
+}
+h4{
+    font-size: 10px;
+    color: rgb(209, 204, 204);
+}
+section{
+    background-color:#5F626C ;
+}
+
+.hebergement-div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
