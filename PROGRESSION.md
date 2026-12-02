@@ -33,7 +33,7 @@ paginate: true
 ## Commit Image
 
 - historique commit 
-<img src="image/Présentation/Git-Graph-Commit.png" alt="Commit Kerian" width="1050">
+<img src="Img/Présentation/Git-Graph-Commit.png" alt="Commit graph" width="1050">
 ---
 
-<img src="image/Présentation/Commit-Kerian.png" alt="Commit Kerian" width="1000">
+<img src="Img/Présentation/Commit-Kerian.png" alt="Commit Kerian" width="1000">
