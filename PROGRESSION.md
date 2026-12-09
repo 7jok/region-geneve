@@ -5,7 +5,6 @@ class: lead
 paginate: true
 --- 
 
-
 # Auteur
 - Josué
 - Kerian
@@ -31,9 +30,8 @@ paginate: true
 ---
 
 ## Commit Image
+### Historique des commits
 
-- historique commit 
-<img src="Img/Présentation/Git-Graph-Commit.png" alt="Commit graph" width="1050">
 ---
 
-<img src="Img/Présentation/Commit-Kerian.png" alt="Commit Kerian" width="1000">
+![bg right:% contain](Img/Présentation/Commit-Kerian.png)
