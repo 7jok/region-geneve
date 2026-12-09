@@ -34,4 +34,4 @@ paginate: true
 
 ---
 
-![bg right:% contain](Img/Présentation/Commit-Kerian.png)
+![bg right:% contain](Img/Présentation/Commit-Josué.png)
